@@ -4,8 +4,8 @@
 class Boks < Formula
   desc "Run coding agents in isolated microVMs, locally"
   homepage "https://github.com/dagsommer/boks"
-  url "https://github.com/dagsommer/boks/archive/refs/tags/v0.1.40.tar.gz"
-  sha256 "45e4dee46b5305e61d4bf7fd02428b199f8f8270c962f2768fef6c6867cc5b5e"
+  url "https://github.com/dagsommer/boks/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "d1614a995b96ecf90e618c82d6e436025aa7fab7f6db9fbab6ac8134864022c7"
   license "Apache-2.0"
   head "https://github.com/dagsommer/boks.git", branch: "main"
 
@@ -77,8 +77,8 @@ class Boks < Formula
   # cdn.kernel.org tarball, the config and the patch set it was built from, which is how the
   # corresponding-source obligation is met.
   resource "guest" do
-    url "https://github.com/dagsommer/boks/releases/download/v0.1.40/boks-guest_0.1.40_arm64.tar.gz"
-    sha256 "eff96b66206c08f5277951f6b31f832d3eebcb7ada2c4ab040b3a6c35b11674b"
+    url "https://github.com/dagsommer/boks/releases/download/v0.2.0/boks-guest_0.2.0_arm64.tar.gz"
+    sha256 "41d6e2f21271d2e7ddbfe242f584bcdd69b433780d1c10fb74ee7587dfc63710"
   end
 
   def install
